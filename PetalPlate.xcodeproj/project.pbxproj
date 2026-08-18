@@ -1,0 +1,430 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BACDB3AC3F8E4613AAECEE2 /* PetalChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 389125423E40846AA8E05D22 /* PetalChrome.swift */; };
+		1256D648181E30FA28E10E0D /* PetalPlateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279427631A4455B5176D27FD /* PetalPlateApp.swift */; };
+		13F1E5DD5C99ECE8E96A7562 /* PetalCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46359A75717A5CB488DC11BD /* PetalCore.swift */; };
+		1F8A700CB80C5AA4B3ED63E8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1139E9B9F731FE1FAFF17420 /* PrivacyInfo.xcprivacy */; };
+		25F0065B94B2B195EC9EE677 /* PetalCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F9BCDF1826653438F16BF5 /* PetalCamera.swift */; };
+		470433758FAE61DEF397CFE7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5A21E8CD367415BF8D19CFF6 /* Assets.xcassets */; };
+		5566D831F4CD4B6E494494EF /* GroveClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD8BCADFBEFC1A1114E9DB90 /* GroveClient.swift */; };
+		57DD3ED8344F9E9F1BF3AC89 /* CalorieBloomPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A91CF6424A7E02E6FE12ECC /* CalorieBloomPage.swift */; };
+		BB11C0F1600001C0DEF00002 /* BloomWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB11C0F1600001C0DEF00001 /* BloomWire.swift */; };
+		BB11DE1E6A7EF001C0DE0002 /* BloomLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB11DE1E6A7EF001C0DE0001 /* BloomLaunch.swift */; };
+		BB11EA7EC0F16001C0DE0002 /* BloomDesk.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB11EA7EC0F16001C0DE0001 /* BloomDesk.swift */; };
+		BB11F0A0E0001C0DEF00001 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = BB11A1A00F1E0001C0DE0002 /* Alamofire */; };
+		F3F063A512C7C66B93F9A0DF /* GrovePages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C7E411497C5E0CE1E7B7B8 /* GrovePages.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A91CF6424A7E02E6FE12ECC /* CalorieBloomPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieBloomPage.swift; sourceTree = "<group>"; };
+		1139E9B9F731FE1FAFF17420 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		279427631A4455B5176D27FD /* PetalPlateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetalPlateApp.swift; sourceTree = "<group>"; };
+		389125423E40846AA8E05D22 /* PetalChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetalChrome.swift; sourceTree = "<group>"; };
+		46359A75717A5CB488DC11BD /* PetalCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetalCore.swift; sourceTree = "<group>"; };
+		59E73920E503FE359EAC7012 /* PetalPlate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PetalPlate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A21E8CD367415BF8D19CFF6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		87C7E411497C5E0CE1E7B7B8 /* GrovePages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrovePages.swift; sourceTree = "<group>"; };
+		A0F9BCDF1826653438F16BF5 /* PetalCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetalCamera.swift; sourceTree = "<group>"; };
+		BB11C0F1600001C0DEF00001 /* BloomWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloomWire.swift; sourceTree = "<group>"; };
+		BB11DE1E6A7EF001C0DE0001 /* BloomLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloomLaunch.swift; sourceTree = "<group>"; };
+		BB11EA7EC0F16001C0DE0001 /* BloomDesk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloomDesk.swift; sourceTree = "<group>"; };
+		DD8BCADFBEFC1A1114E9DB90 /* GroveClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroveClient.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BB11F0A0E0001C0DEF00002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB11F0A0E0001C0DEF00001 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0001E1E0BF2387C53366B32D /* PetalPlate */ = {
+			isa = PBXGroup;
+			children = (
+				5A21E8CD367415BF8D19CFF6 /* Assets.xcassets */,
+				279427631A4455B5176D27FD /* PetalPlateApp.swift */,
+				BB11DE1E6A7EF001C0DE0001 /* BloomLaunch.swift */,
+				BB11C0F1600001C0DEF00001 /* BloomWire.swift */,
+				BB11EA7EC0F16001C0DE0001 /* BloomDesk.swift */,
+				1139E9B9F731FE1FAFF17420 /* PrivacyInfo.xcprivacy */,
+				5D5FB6A727F049DC1C0AF598 /* BloomUI */,
+				92513D1E144531605F191FF9 /* CalorieBloom */,
+				C997F38FFD2D4303B267DD00 /* GroveSearch */,
+			);
+			path = PetalPlate;
+			sourceTree = "<group>";
+		};
+		31A1E806F3B52CCB3132D6C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				59E73920E503FE359EAC7012 /* PetalPlate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5D5FB6A727F049DC1C0AF598 /* BloomUI */ = {
+			isa = PBXGroup;
+			children = (
+				389125423E40846AA8E05D22 /* PetalChrome.swift */,
+				46359A75717A5CB488DC11BD /* PetalCore.swift */,
+			);
+			path = BloomUI;
+			sourceTree = "<group>";
+		};
+		92513D1E144531605F191FF9 /* CalorieBloom */ = {
+			isa = PBXGroup;
+			children = (
+				0A91CF6424A7E02E6FE12ECC /* CalorieBloomPage.swift */,
+			);
+			path = CalorieBloom;
+			sourceTree = "<group>";
+		};
+		BA17D018DB21B5C0DDEE108E = {
+			isa = PBXGroup;
+			children = (
+				0001E1E0BF2387C53366B32D /* PetalPlate */,
+				31A1E806F3B52CCB3132D6C0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C997F38FFD2D4303B267DD00 /* GroveSearch */ = {
+			isa = PBXGroup;
+			children = (
+				DD8BCADFBEFC1A1114E9DB90 /* GroveClient.swift */,
+				87C7E411497C5E0CE1E7B7B8 /* GrovePages.swift */,
+				A0F9BCDF1826653438F16BF5 /* PetalCamera.swift */,
+			);
+			path = GroveSearch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		47CEE18BC227EC155EC1591E /* PetalPlate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74A03D5A762B5B14D4A52409 /* Build configuration list for PBXNativeTarget "PetalPlate" */;
+			buildPhases = (
+				47051D1C70FCA3536DE56F1A /* Sources */,
+				BB11F0A0E0001C0DEF00002 /* Frameworks */,
+				F5003738BAE3FB8062D7B54A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PetalPlate;
+			packageProductDependencies = (
+				BB11A1A00F1E0001C0DE0002 /* Alamofire */,
+			);
+			productName = PetalPlate;
+			productReference = 59E73920E503FE359EAC7012 /* PetalPlate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5B524E7F18FD4A4AFF9995B1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					47CEE18BC227EC155EC1591E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 137B1AE13FF9E5CF762A76D9 /* Build configuration list for PBXProject "PetalPlate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BA17D018DB21B5C0DDEE108E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BB11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 31A1E806F3B52CCB3132D6C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				47CEE18BC227EC155EC1591E /* PetalPlate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F5003738BAE3FB8062D7B54A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				470433758FAE61DEF397CFE7 /* Assets.xcassets in Resources */,
+				1F8A700CB80C5AA4B3ED63E8 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		47051D1C70FCA3536DE56F1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB11DE1E6A7EF001C0DE0002 /* BloomLaunch.swift in Sources */,
+				BB11C0F1600001C0DEF00002 /* BloomWire.swift in Sources */,
+				BB11EA7EC0F16001C0DE0002 /* BloomDesk.swift in Sources */,
+				57DD3ED8344F9E9F1BF3AC89 /* CalorieBloomPage.swift in Sources */,
+				5566D831F4CD4B6E494494EF /* GroveClient.swift in Sources */,
+				F3F063A512C7C66B93F9A0DF /* GrovePages.swift in Sources */,
+				25F0065B94B2B195EC9EE677 /* PetalCamera.swift in Sources */,
+				0BACDB3AC3F8E4613AAECEE2 /* PetalChrome.swift in Sources */,
+				13F1E5DD5C99ECE8E96A7562 /* PetalCore.swift in Sources */,
+				1256D648181E30FA28E10E0D /* PetalPlateApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		31E8193A8DE9EED80F13F5CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		987FDE4568EFCF878AF3312C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PetalPlate;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "PetalPlate uses the camera to recognize packaged food barcodes for gentle logging.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.petalplate.nourish;
+				PRODUCT_NAME = PetalPlate;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B3938F6B290A41CEA6D5F77F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F39A4745F2BB90B4ED977489 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PetalPlate;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "PetalPlate uses the camera to recognize packaged food barcodes for gentle logging.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.petalplate.nourish;
+				PRODUCT_NAME = PetalPlate;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		137B1AE13FF9E5CF762A76D9 /* Build configuration list for PBXProject "PetalPlate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3938F6B290A41CEA6D5F77F /* Debug */,
+				31E8193A8DE9EED80F13F5CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		74A03D5A762B5B14D4A52409 /* Build configuration list for PBXNativeTarget "PetalPlate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				987FDE4568EFCF878AF3312C /* Debug */,
+				F39A4745F2BB90B4ED977489 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BB11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/wrandecima-bit/Alamofire";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BB11A1A00F1E0001C0DE0002 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5B524E7F18FD4A4AFF9995B1 /* Project object */;
+}
