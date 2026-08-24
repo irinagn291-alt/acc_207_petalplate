@@ -1,4 +1,3 @@
-import Combine
 import Foundation
 import SwiftUI
 
@@ -71,24 +70,9 @@ final class GroveClient: @unchecked Sendable {
     }
 
     private func bloom(_ url: URL) async throws -> Data {
-        try await withCheckedThrowingContinuation { cont in
-            var holder: AnyCancellable?
-            holder = session.dataTaskPublisher(for: url)
-                .tryMap { data, resp -> Data in
-                    guard (resp as? HTTPURLResponse)?.statusCode == 200 else { throw GroveMiss.quiet }
-                    return data
-                }
-                .first()
-                .sink(
-                    receiveCompletion: { done in
-                        if case .failure(let err) = done { cont.resume(throwing: err) }
-                        _ = holder
-                    },
-                    receiveValue: { data in
-                        cont.resume(returning: data)
-                    }
-                )
-        }
+        let (data, resp) = try await session.data(from: url)
+        guard (resp as? HTTPURLResponse)?.statusCode == 200 else { throw GroveMiss.quiet }
+        return data
     }
 
     private func open(_ data: Data) throws -> [String: Any] {
